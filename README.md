@@ -1,6 +1,6 @@
 # Wintavia
 
-Word・Excel・PowerPoint で開いている文書を、画面の左の細いタブバーにまとめて表示し、クリックで切り替えられる Windows アプリです。
+開いている Word・Excel・PowerPoint のファイルを、縦のタブで切り替えられる Windows アプリです。AI をつなぐと、資料の直しを頼んで、直した所を確かめられます。Windows 11 とデスクトップ版の Office で、無料で使えます。
 
 **紹介サイト: [wintavia.yorihako.com/ja/](https://wintavia.yorihako.com/ja/)**（実演の動画と、できることの紹介）
 **Website (English): [wintavia.yorihako.com](https://wintavia.yorihako.com/)** — *English follows Japanese.*
@@ -102,7 +102,7 @@ codex mcp add wintavia -- "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-mcp.
 
 ## English
 
-Wintavia shows the Word, Excel and PowerPoint documents you have open in one slim tab bar on the left of the screen, so you can switch between them with a click.
+Find and switch between your open Word, Excel and PowerPoint files with vertical tabs. Connect an AI assistant to edit them, then review what it changed. Free on Windows 11 with desktop Office.
 
 **Website: [wintavia.yorihako.com](https://wintavia.yorihako.com/)** (demo video and features)
 
