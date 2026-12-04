@@ -76,8 +76,8 @@ codex mcp add wintavia -- "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-mcp.
 ```
 
 - Wintavia を起動しておいてください（タブバーを隠していても使えます）。
-- AI ツールやコマンドから文書を見るには、タブバーの「設定」→「ほかのツールからの操作」で「AI やコマンドから、開いている文書を見られるようにする」にチェックを入れます（最初はオフ）。オンにすると、設定の「AI ツールへの登録…」から上のコマンドをコピーできます。
-- 文書の**書き換え**は、さらに「書き換えも許可する（保存はしない）」にチェックを入れたときだけ使えます。変更は保存されないまま Office に残り、保存するかどうかは自分で決められます。**保存・閉じる**は、さらに「保存・閉じるも許可する」を入れたときだけです。これらの許可は AI ツールやコマンドからは変えられません。
+- AI ツールやコマンドから文書を見るには、タブバーの「設定」→「AI・コマンドからの操作」で「AI やコマンドから使えるようにする」をオンにします（最初はオフ）。オンにすると、設定の「AI とのつなぎ方」から上のコマンドをコピーできます。
+- オンにすると「見るだけ」「書き換えも」「保存も」から選べます。文書の**書き換え**は「書き換えも」を選んだときだけ使えます。変更は保存されないまま Office に残り、保存するかどうかは自分で決められます。**保存・閉じる**は「保存も」を選んだときだけです。これらの許可は AI ツールやコマンドからは変えられません。
 - AI やコマンドが Wintavia を通して変えた所は、タブバーの「AI の変更」で、シート・スライドごとに変更前と変更後を確かめられます（押すとその場所へ移ります）。14 日分の履歴が残り、閉じた文書も「開いて見る」で確かめられます。Word では、AI の変更は変更履歴にも残ります。戻したいときは、AI に頼んでください。
 - これらの許可と記録は、Wintavia を通した操作だけに働きます。AI ツールがスクリプトなどで Office を直接操作すると、許可に関係なく変更でき、「AI の変更」にも載りません（Word の変更履歴にも残らないことがあります）。
 - **AI ツールに読ませた文書の内容は、その AI サービスに送られます。** 会社の文書を扱うときは、社内の決まりを確認してください。Wintavia 自身は外部に送信しません。
@@ -161,8 +161,8 @@ codex mcp add wintavia -- "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-mcp.
 ```
 
 - Keep Wintavia running (the tab bar may be hidden).
-- To let AI tools and the command line see your documents, turn on "Let AI tools and commands see your open documents" in the tab bar: Settings > "Access from other tools" (off by default). Then "Set up your AI tool…" in Settings lets you copy the command above.
-- **Changing** documents also needs "Also allow changing documents (not saving)". Changes stay unsaved in Office, so you decide whether to save. **Saving and closing** need "Also allow saving and closing documents" as well. AI tools and the command line cannot change these permissions.
+- To let AI tools and the command line see your documents, turn on "Let AI tools and commands use your documents" in the tab bar: Settings > "Access from AI and commands" (off by default). Then "How to connect your AI" in Settings lets you copy the command above.
+- Once it is on, choose "Read only", "Edit too" or "Save too". **Changing** documents needs "Edit too". Changes stay unsaved in Office, so you decide whether to save. **Saving and closing** need "Save too". AI tools and the command line cannot change these permissions.
 - Changes made by AI tools and commands through Wintavia are listed under "AI changes" in the tab bar, sheet by sheet and slide by slide, with before and after (click one to go there). Changes are kept for 14 days; for a closed document, choose "Open and show". In Word, AI edits are also recorded with Track Changes. To revert a change, ask your AI tool.
 - These permissions and records apply only to what goes through Wintavia. If an AI tool drives Office directly, for example with a script, it can make changes regardless of these permissions, and they do not appear in "AI changes" (and may not be recorded with Track Changes).
 - **Document contents read by an AI tool are sent to that AI service.** Check your company's rules before using it with work documents. Wintavia itself sends nothing.
