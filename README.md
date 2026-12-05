@@ -11,7 +11,7 @@
 
 - 開いている Word・Excel・PowerPoint の文書を、アプリやウィンドウをまたいで 1 本のタブバーに並べる
 - マウスを乗せると文書名が読める幅に広がる（幅はドラッグで調整）
-- お気に入り・履歴から文書を開く、右クリックでフォルダを開く・パスのコピー・まとめて閉じる
+- お気に入り・履歴から文書を開く、右クリックでフォルダを開く・パスや URL のコピー・ウィンドウを集める・まとめて閉じる
 - Win + 矢印キーでのウィンドウの整列に対応
 - コマンド（`wintavia-cli`）や AI クライアント（MCP）からも、タブバーと同じ操作ができる
 - 日本語 / 英語、ダーク / ライト
@@ -113,7 +113,7 @@ Find and switch between your open Word, Excel and PowerPoint files with vertical
 
 - One tab bar for all open Word / Excel / PowerPoint documents, across apps and windows
 - Hover to expand and read full document names (drag to resize)
-- Favorites and history; right-click to open the folder, copy the path or close documents
+- Favorites and history; right-click to open the folder, copy the path or URL, gather windows or close documents
 - Works with Win + arrow window snapping
 - The same operations are available from the command line (`wintavia-cli`) and AI clients (MCP)
 - Japanese / English, dark / light themes
