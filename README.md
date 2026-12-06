@@ -96,6 +96,7 @@ codex mcp add wintavia -- "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-mcp.
 
 - [Issues](../../issues) から「不具合の報告」または「要望」を選んで書いてください。**書いた内容は誰でも見られます。** 会社の文書名・ファイルのパス・画面の機密情報は書かないでください。
 - お返事や対応の時期はお約束できませんが、いただいた報告はすべて確認し、改善に役立てます。
+- GitHub のアカウントがなくても、[ご意見・ご要望のフォーム](https://wintavia.yorihako.com/ja/feedback/)から送れます（内容は公開されません）。
 - 公開したくない内容は、メール（support@yorihako.com）でお知らせください。
 - セキュリティ上の問題は、公開の issue ではなく [SECURITY.md](SECURITY.md) の方法で非公開でお知らせください。
 
@@ -172,7 +173,7 @@ Command line: `& "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-cli.exe" list
 
 ### Bug reports and requests
 
-Use [Issues](../../issues) and choose "Bug report" or "Feature request". **Issues are public**: do not include company document names, file paths or confidential screenshots. We cannot promise when we will reply or fix an issue, but we read every report and use it to improve Wintavia. For anything you would rather not post publicly, email support@yorihako.com. Report security issues privately as described in [SECURITY.md](SECURITY.md).
+Use [Issues](../../issues) and choose "Bug report" or "Feature request". **Issues are public**: do not include company document names, file paths or confidential screenshots. We cannot promise when we will reply or fix an issue, but we read every report and use it to improve Wintavia. Without a GitHub account, use the [feedback form](https://wintavia.yorihako.com/feedback/); it is not public. For anything you would rather not post publicly, email support@yorihako.com. Report security issues privately as described in [SECURITY.md](SECURITY.md).
 
 ---
 
