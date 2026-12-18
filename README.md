@@ -61,9 +61,16 @@ Get-FileHash .\Wintavia-Setup-<版>.exe -Algorithm SHA256
 
 Wintavia はパソコンの中だけで動作し、文書の内容・ファイル名・利用状況などを外部に送信しません。設定・お気に入り・履歴と、AI やコマンドが変えた所の記録（14 日分。変更前と変更後の抜粋を含みます）は、パソコンの中にだけ保存します。記録は設定から消せます。
 
-## AI ツールとつなぐ（上級者向け）
+## AI ツールとつなぐ（Office の MCP サーバー・上級者向け）
 
 Wintavia には、Claude Code や Codex などの AI ツールから、開いている文書の一覧・内容の読み取り・切り替えなどを行うための **MCP サーバー（`wintavia-mcp`）** と、**コマンド（`wintavia-cli`）** が入っています。使わなくても、タブバーの機能には影響ありません。
+
+Word・Excel・PowerPoint のための Office の MCP サーバーとして、次の点が特長です。
+
+- ファイルではなく、デスクトップ版の Office で**いま開いている文書**をそのまま扱う
+- 1 回の頼みごとの途中で失敗したら、その頼みごとの変更を**元に戻す**（戻せなかったものがあれば、そう知らせる）
+- AI が変えた所は、タブバーの「AI の変更」に**変更前と変更後**が残る
+- MCP サーバーはパソコンの中だけで動く（文書の内容を AI サービスに送るかどうかは、使う AI ツールしだい）
 
 ### AI ツールに登録する（PowerShell で実行）
 
@@ -149,9 +156,16 @@ Free to use for personal and commercial purposes. See [LICENSE.txt](LICENSE.txt)
 
 Wintavia runs only on your PC and does not send document contents, file names or usage data anywhere. Settings, favorites, history and the record of changes made by AI tools and commands (14 days, including short before/after excerpts) are stored only on your PC. You can delete the record in Settings.
 
-### Connect AI tools (advanced)
+### Connect AI tools: Office MCP server for Word, Excel and PowerPoint (advanced)
 
 Wintavia includes an **MCP server (`wintavia-mcp`)** and a **command-line tool (`wintavia-cli`)** so that AI tools such as Claude Code and Codex can list, read and switch your open documents. You do not need them to use the tab bar.
+
+As an Office MCP server for Word, Excel and PowerPoint, it:
+
+- works on the documents **you have open** in desktop Office, not on files on disk
+- **undoes the changes of a request** if a step of that request fails (and says so if something could not be undone)
+- keeps **before and after** for each change an AI tool made, under "AI changes" in the tab bar
+- runs only on your PC (whether document contents go to an AI service depends on the AI tool you use)
 
 ```powershell
 # Claude Code
