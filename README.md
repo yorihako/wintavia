@@ -81,6 +81,8 @@ Word・Excel・PowerPoint のための Office の MCP サーバーとして、�
 5. Wintavia の「設定」→「AI・コマンドからの操作」で「AI やコマンドから使えるようにする」をオンにします（最初はオフ）。
 
 > 追加のときに、提供元が Anthropic によって検証されていないという注意が出ます。上の [Releases](../../releases) からダウンロードしたファイルであることを確かめてください（ハッシュ値は `SHA256SUMS.txt` にあります）。
+>
+> Wintavia を更新すると、Claude とのつながりがいったん切れます。更新のあとに Claude を開き直してください。
 
 ### Claude Code・Codex に登録する（PowerShell で実行）
 
@@ -186,6 +188,8 @@ As an Office MCP server for Word, Excel and PowerPoint, it:
 5. In Wintavia, turn on "Let AI tools and commands use your documents" under Settings > "Access from AI and commands" (off by default).
 
 > Claude warns that the developer has not been verified by Anthropic. Make sure you downloaded the file from [Releases](../../releases) (its hash is in `SHA256SUMS.txt`).
+>
+> Updating Wintavia disconnects it from Claude. Restart Claude after an update.
 
 #### Register it with Claude Code or Codex (PowerShell)
 
