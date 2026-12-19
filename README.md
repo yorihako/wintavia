@@ -63,7 +63,7 @@ Wintavia はパソコンの中だけで動作し、文書の内容・ファイ�
 
 ## AI ツールとつなぐ（Office の MCP サーバー・上級者向け）
 
-Wintavia には、Claude Code や Codex などの AI ツールから、開いている文書の一覧・内容の読み取り・切り替えなどを行うための **MCP サーバー（`wintavia-mcp`）** と、**コマンド（`wintavia-cli`）** が入っています。使わなくても、タブバーの機能には影響ありません。
+Wintavia には、Claude（デスクトップアプリ・Claude Code）や Codex などの AI ツールから、開いている文書の一覧・内容の読み取り・切り替えなどを行うための **MCP サーバー（`wintavia-mcp`）** と、**コマンド（`wintavia-cli`）** が入っています。使わなくても、タブバーの機能には影響ありません。
 
 Word・Excel・PowerPoint のための Office の MCP サーバーとして、次の点が特長です。
 
@@ -72,7 +72,17 @@ Word・Excel・PowerPoint のための Office の MCP サーバーとして、�
 - AI が変えた所は、タブバーの「AI の変更」に**変更前と変更後**が残る
 - MCP サーバーはパソコンの中だけで動く（文書の内容を AI サービスに送るかどうかは、使う AI ツールしだい）
 
-### AI ツールに登録する（PowerShell で実行）
+### Claude のデスクトップアプリに追加する
+
+1. Wintavia を入れて起動しておきます。
+2. [Releases](../../releases) から `Wintavia-<版>.mcpb` をダウンロードします。
+3. Claude のデスクトップアプリで「設定」→「デスクトップアプリ」を開き、「拡張機能」の「管理」→「詳細設定」→「拡張機能をインストール」を押します。
+4. ダウンロードしたファイルを選んで「プレビュー」を押し、「インストール」を押します。もう一度確認が出たら「インストール」を選びます。
+5. Wintavia の「設定」→「AI・コマンドからの操作」で「AI やコマンドから使えるようにする」をオンにします（最初はオフ）。
+
+> 追加のときに、提供元が Anthropic によって検証されていないという注意が出ます。上の [Releases](../../releases) からダウンロードしたファイルであることを確かめてください（ハッシュ値は `SHA256SUMS.txt` にあります）。
+
+### Claude Code・Codex に登録する（PowerShell で実行）
 
 ```powershell
 # Claude Code
@@ -158,7 +168,7 @@ Wintavia runs only on your PC and does not send document contents, file names or
 
 ### Connect AI tools: Office MCP server for Word, Excel and PowerPoint (advanced)
 
-Wintavia includes an **MCP server (`wintavia-mcp`)** and a **command-line tool (`wintavia-cli`)** so that AI tools such as Claude Code and Codex can list, read and switch your open documents. You do not need them to use the tab bar.
+Wintavia includes an **MCP server (`wintavia-mcp`)** and a **command-line tool (`wintavia-cli`)** so that AI tools such as Claude (desktop app and Claude Code) and Codex can list, read and switch your open documents. You do not need them to use the tab bar.
 
 As an Office MCP server for Word, Excel and PowerPoint, it:
 
@@ -166,6 +176,18 @@ As an Office MCP server for Word, Excel and PowerPoint, it:
 - **undoes the changes of a request** if a step of that request fails (and says so if something could not be undone)
 - keeps **before and after** for each change an AI tool made, under "AI changes" in the tab bar
 - runs only on your PC (whether document contents go to an AI service depends on the AI tool you use)
+
+#### Add it to the Claude desktop app
+
+1. Install Wintavia and keep it running.
+2. Download `Wintavia-<version>.mcpb` from [Releases](../../releases).
+3. In the Claude desktop app, open Settings > Desktop app. Next to Extensions, choose Manage > Advanced settings > Install Extension.
+4. Select the file you downloaded, preview it and choose Install. Choose Install again if Claude asks you to confirm.
+5. In Wintavia, turn on "Let AI tools and commands use your documents" under Settings > "Access from AI and commands" (off by default).
+
+> Claude warns that the developer has not been verified by Anthropic. Make sure you downloaded the file from [Releases](../../releases) (its hash is in `SHA256SUMS.txt`).
+
+#### Register it with Claude Code or Codex (PowerShell)
 
 ```powershell
 # Claude Code
