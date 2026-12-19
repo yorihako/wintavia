@@ -24,7 +24,7 @@ You choose there how far your AI may go: read only, edit too, or save too.
 
 - "Apply the review comments in this document." In Word, changes are tracked.
 - "Check this presentation before I send it." Nothing is changed.
-- "I want to send a request about Wintavia." Your AI writes it and shows you the text; you press Submit.
+- "I want to send a request about Wintavia." Your AI writes it and opens the form with the text filled in; you press Submit.
 
 ## Where it works
 
@@ -32,7 +32,12 @@ Claude Code (including the Code tab of the Claude desktop app), Cowork sessions 
 
 ## Privacy
 
-Wintavia itself does not connect to the internet. What your AI reads from your files is sent to its provider, as with anything you share in a conversation. See the [privacy notes](https://yorihako.com/#privacy).
+- This plugin collects nothing. It only starts the Wintavia connection on your PC.
+- Wintavia itself does not connect to the internet. What your AI reads from your files is sent to its provider, as with anything you share in a conversation.
+- Wintavia keeps a record of what your AI changed, with short before and after excerpts, on your PC for 14 days. You can clear it in Settings.
+- If you ask your AI to send a request about Wintavia, it opens our feedback form in your browser with the text filled in. The form is hosted by Tally, and the text reaches our site and Tally when the form opens. Nothing is submitted until you press Submit.
+
+See [how Wintavia keeps your work safe](https://wintavia.yorihako.com/safety/) and the [privacy notes](https://yorihako.com/#privacy).
 
 ## Troubleshooting
 
