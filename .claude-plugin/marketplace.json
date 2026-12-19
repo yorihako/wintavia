@@ -1,0 +1,12 @@
+{
+  "name": "wintavia",
+  "owner": { "name": "Yorihako Studio" },
+  "metadata": { "description": "Work with the Word, Excel and PowerPoint files open on your Windows PC." },
+  "plugins": [
+    {
+      "name": "wintavia",
+      "source": "./plugin",
+      "description": "Work with the Word, Excel and PowerPoint files open on your Windows PC. Requires the free Wintavia app."
+    }
+  ]
+}

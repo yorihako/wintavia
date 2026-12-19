@@ -1,0 +1,14 @@
+{
+  "name": "wintavia",
+  "displayName": "Wintavia",
+  "version": "0.38.0",
+  "description": "Work with the Word, Excel and PowerPoint files open on your Windows PC. Requires the free Wintavia app.",
+  "author": { "name": "Yorihako Studio", "url": "https://wintavia.yorihako.com/" },
+  "homepage": "https://wintavia.yorihako.com/office-mcp/",
+  "repository": "https://github.com/yorihako/wintavia",
+  "keywords": ["office", "word", "excel", "powerpoint", "windows"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://wintavia.yorihako.com/office-mcp/",
+  "supportUrl": "https://github.com/yorihako/wintavia/issues",
+  "privacyPolicyUrl": "https://yorihako.com/#privacy"
+}

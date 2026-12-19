@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wintavia": {
+      "command": "cmd",
+      "args": ["/d", "/c", "cd /d %LOCALAPPDATA%\\Programs\\Wintavia\\app && .\\wintavia-mcp.exe"]
+    }
+  }
+}

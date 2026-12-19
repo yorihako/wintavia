@@ -24,9 +24,15 @@
 
 ## ダウンロードとインストール
 
-1. [Releases](../../releases) から最新の `Wintavia-Setup-<版>.exe` をダウンロードします。
+1. [最新のインストーラーをダウンロード](https://wintavia.yorihako.com/download)します（これまでの版は [Releases](../../releases)）。
 2. ダウンロードしたファイルが本物か確かめます（下の「ファイルの確認」）。
 3. 実行して「OK」を押すとインストールされます。
+
+**AI に頼んでインストール・更新する**: Word・Excel・PowerPoint を保存して閉じてから、PC でコマンドを実行できる AI（Claude Code や Codex など）に、次の文を送ります。
+
+```text
+https://wintavia.yorihako.com/install.md を読んで、Wintavia をインストールして。インストール済みなら、更新して。
+```
 
 > **「Windows によって PC が保護されました」と表示された場合**
 > Wintavia は有償のコード署名証明書を使っていないため、この表示が出ます。「ファイルの確認」で本物であることを確かめてから、「詳細情報」→「実行」を押してください。
@@ -74,7 +80,7 @@ Word・Excel・PowerPoint のための Office の MCP サーバーとして、�
 
 ### Claude のデスクトップアプリに追加する
 
-1. Wintavia を入れて起動しておきます。
+1. Wintavia をインストールして起動しておきます。
 2. [Releases](../../releases) から `Wintavia-<版>.mcpb` をダウンロードします。
 3. Claude のデスクトップアプリで「設定」→「デスクトップアプリ」を開き、「拡張機能」の「管理」を押します。
 4. 開いた画面に、ダウンロードしたファイルをドラッグし、「インストール」を押します。もう一度確認が出たら「インストール」を選びます。
@@ -82,7 +88,7 @@ Word・Excel・PowerPoint のための Office の MCP サーバーとして、�
 
 > 追加のときに、提供元が Anthropic によって検証されていないという注意が出ます。上の [Releases](../../releases) からダウンロードしたファイルであることを確かめてください（ハッシュ値は `SHA256SUMS.txt` にあります）。
 >
-> Wintavia を更新すると、Claude とのつながりがいったん切れます。更新のあとに Claude を開き直してください。
+> Wintavia を更新したあとに、Claude から Wintavia を使えなくなったら、Claude を開き直してください。
 
 ### Claude Code・Codex に登録する（PowerShell で実行）
 
@@ -146,9 +152,15 @@ Find and switch between your open Word, Excel and PowerPoint files with vertical
 
 ### Download and install
 
-1. Download the latest `Wintavia-Setup-<version>.exe` from [Releases](../../releases).
+1. [Download the latest installer](https://wintavia.yorihako.com/download) (earlier versions are in [Releases](../../releases)).
 2. Verify the file (see "Verify the file" below).
 3. Run it and click "OK".
+
+**Ask your AI to install or update it**: save and close Word, Excel and PowerPoint, then send this to an AI that can run commands on your PC, such as Claude Code or Codex.
+
+```text
+Read https://wintavia.yorihako.com/install.md and install Wintavia. If it is already installed, update it.
+```
 
 > **If you see "Windows protected your PC"**: Wintavia is not signed with a paid code signing certificate, so Windows shows this warning. After verifying the file, click "More info" and then "Run anyway". On company PCs, your IT policy may block it; please contact your IT department with the hash value below.
 
@@ -189,7 +201,7 @@ As an Office MCP server for Word, Excel and PowerPoint, it:
 
 > Claude warns that the developer has not been verified by Anthropic. Make sure you downloaded the file from [Releases](../../releases) (its hash is in `SHA256SUMS.txt`).
 >
-> Updating Wintavia disconnects it from Claude. Restart Claude after an update.
+> If Claude can no longer use Wintavia after an update, restart Claude.
 
 #### Register it with Claude Code or Codex (PowerShell)
 
