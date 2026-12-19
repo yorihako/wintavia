@@ -76,8 +76,8 @@ Word・Excel・PowerPoint のための Office の MCP サーバーとして、�
 
 1. Wintavia を入れて起動しておきます。
 2. [Releases](../../releases) から `Wintavia-<版>.mcpb` をダウンロードします。
-3. Claude のデスクトップアプリで「設定」→「デスクトップアプリ」を開き、「拡張機能」の「管理」→「詳細設定」→「拡張機能をインストール」を押します。
-4. ダウンロードしたファイルを選んで「プレビュー」を押し、「インストール」を押します。もう一度確認が出たら「インストール」を選びます。
+3. Claude のデスクトップアプリで「設定」→「デスクトップアプリ」を開き、「拡張機能」の「管理」を押します。
+4. 開いた画面に、ダウンロードしたファイルをドラッグし、「インストール」を押します。もう一度確認が出たら「インストール」を選びます。
 5. Wintavia の「設定」→「AI・コマンドからの操作」で「AI やコマンドから使えるようにする」をオンにします（最初はオフ）。
 
 > 追加のときに、提供元が Anthropic によって検証されていないという注意が出ます。上の [Releases](../../releases) からダウンロードしたファイルであることを確かめてください（ハッシュ値は `SHA256SUMS.txt` にあります）。
@@ -183,8 +183,8 @@ As an Office MCP server for Word, Excel and PowerPoint, it:
 
 1. Install Wintavia and keep it running.
 2. Download `Wintavia-<version>.mcpb` from [Releases](../../releases).
-3. In the Claude desktop app, open Settings > Desktop app. Next to Extensions, choose Manage > Advanced settings > Install Extension.
-4. Select the file you downloaded, preview it and choose Install. Choose Install again if Claude asks you to confirm.
+3. In the Claude desktop app, open Settings > Desktop app. Next to Extensions, choose Manage.
+4. Drag the file you downloaded onto that screen and choose Install. Choose Install again if Claude asks you to confirm.
 5. In Wintavia, turn on "Let AI tools and commands use your documents" under Settings > "Access from AI and commands" (off by default).
 
 > Claude warns that the developer has not been verified by Anthropic. Make sure you downloaded the file from [Releases](../../releases) (its hash is in `SHA256SUMS.txt`).
