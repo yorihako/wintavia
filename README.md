@@ -69,7 +69,7 @@ Wintavia はパソコンの中だけで動作し、文書の内容・ファイ�
 
 ## AI ツールとつなぐ（Office の MCP サーバー・上級者向け）
 
-Wintavia には、Claude（デスクトップアプリ・Claude Code）や Codex などの AI ツールから、開いている文書の一覧・内容の読み取り・切り替えなどを行うための **MCP サーバー（`wintavia-mcp`）** と、**コマンド（`wintavia-cli`）** が入っています。使わなくても、タブバーの機能には影響ありません。
+Wintavia には、Claude（デスクトップアプリ・Claude Code）・Codex・Antigravity などの AI ツールから、開いている文書の一覧・内容の読み取り・切り替えなどを行うための **MCP サーバー（`wintavia-mcp`）** と、**コマンド（`wintavia-cli`）** が入っています。使わなくても、タブバーの機能には影響ありません。
 
 Word・Excel・PowerPoint のための Office の MCP サーバーとして、次の点が特長です。
 
@@ -90,7 +90,7 @@ Word・Excel・PowerPoint のための Office の MCP サーバーとして、�
 >
 > Wintavia を更新したあとに、Claude から Wintavia を使えなくなったら、Claude を開き直してください。
 
-### Claude Code・Codex に登録する（PowerShell で実行）
+### Claude Code・Codex・Antigravity（コマンド版）に登録する（PowerShell で実行）
 
 ```powershell
 # Claude Code
@@ -98,6 +98,9 @@ claude mcp add --transport stdio --scope user wintavia -- "$env:LOCALAPPDATA\Pro
 
 # Codex
 codex mcp add wintavia -- "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-mcp.exe"
+
+# Antigravity
+agy mcp add wintavia "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-mcp.exe"
 ```
 
 - Wintavia を起動しておいてください（タブバーを隠していても使えます）。
@@ -182,7 +185,7 @@ Wintavia runs only on your PC and does not send document contents, file names or
 
 ### Connect AI tools: Office MCP server for Word, Excel and PowerPoint (advanced)
 
-Wintavia includes an **MCP server (`wintavia-mcp`)** and a **command-line tool (`wintavia-cli`)** so that AI tools such as Claude (desktop app and Claude Code) and Codex can list, read and switch your open documents. You do not need them to use the tab bar.
+Wintavia includes an **MCP server (`wintavia-mcp`)** and a **command-line tool (`wintavia-cli`)** so that AI tools such as Claude (desktop app and Claude Code), Codex and Antigravity can list, read and switch your open documents. You do not need them to use the tab bar.
 
 As an Office MCP server for Word, Excel and PowerPoint, it:
 
@@ -203,7 +206,7 @@ As an Office MCP server for Word, Excel and PowerPoint, it:
 >
 > If Claude can no longer use Wintavia after an update, restart Claude.
 
-#### Register it with Claude Code or Codex (PowerShell)
+#### Register it with Claude Code, Codex or Antigravity CLI (PowerShell)
 
 ```powershell
 # Claude Code
@@ -211,6 +214,9 @@ claude mcp add --transport stdio --scope user wintavia -- "$env:LOCALAPPDATA\Pro
 
 # Codex
 codex mcp add wintavia -- "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-mcp.exe"
+
+# Antigravity
+agy mcp add wintavia "$env:LOCALAPPDATA\Programs\Wintavia\app\wintavia-mcp.exe"
 ```
 
 - Keep Wintavia running (the tab bar may be hidden).
