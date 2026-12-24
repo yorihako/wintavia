@@ -1,7 +1,7 @@
 {
   "name": "wintavia",
   "displayName": "Wintavia",
-  "version": "0.40.1",
+  "version": "0.40.2",
   "description": "Work with the Word, Excel and PowerPoint files open on your Windows PC. Requires the free Wintavia app.",
   "author": { "name": "Yorihako Studio", "url": "https://wintavia.yorihako.com/" },
   "homepage": "https://wintavia.yorihako.com/office-mcp/",
